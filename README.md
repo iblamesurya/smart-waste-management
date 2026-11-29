@@ -1,4 +1,4 @@
-# Smart Municipal Waste Management System
+# Smart  Waste Management System
 
 A full-stack **Spring Boot Microservices** + **React (Vite)** application for municipal smart-bin monitoring, citizen waste complaint reporting (with GPS coordinates and photo upload), waste collection tracking, and route management.
 
